@@ -9,6 +9,7 @@
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/fraunces-latin-full-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/style.css">
+<script src="assets/js/reistijd.js" defer></script>
 <script src="assets/js/main.js" defer></script>
 </head>
 <body>
@@ -113,28 +114,40 @@
   </div>
 
   <section id="werkgebied">
-    <div class="wrap split">
+    <div class="wrap">
       <div class="reveal">
         <span class="eyebrow">Werkgebied</span>
-        <h2>Binnen <em>30 km</em> van Dordrecht</h2>
-        <p>Ik help je heel graag tijdens je kraamweek. Belangrijk is wel dat je binnen een straal van 30 kilometer van Dordrecht woont.</p>
-        <ul class="towns" id="towns"></ul>
-        <label for="town-input"><strong>Kom ik ook bij jou?</strong></label>
-        <div class="check" style="margin-top:.6rem">
-          <input id="town-input" type="text" placeholder="Typ je woonplaats" autocomplete="address-level2">
-        </div>
-        <p class="check-result" id="town-result" aria-live="polite"></p>
+        <h2>Maximaal <em>30 minuten</em> rijden</h2>
+        <p class="lead">Mijn werkgebied gaat niet op kilometers maar op reistijd: ik wil binnen een half uur bij je kunnen zijn. Door werkzaamheden aan bruggen en tunnels rond Dordrecht verandert dat per periode. Vul hieronder in wanneer je je baby verwacht, dan zie je direct of ik bij je kan komen.</p>
       </div>
-      <div class="map-card reveal">
-        <svg viewBox="80 34 440 452" role="img" aria-label="Kaart met een cirkel van 30 kilometer rond Dordrecht en de plaatsen binnen het werkgebied">
-          <circle class="ring2" cx="300" cy="260" r="210"/>
-          <circle class="ring" cx="300" cy="260" r="210"/>
-          <circle class="ring" cx="300" cy="260" r="105" opacity=".5"/>
-          <path d="M60 170 C 160 200, 230 250, 300 255 S 460 240, 560 262" fill="none" stroke="#b9cbd6" stroke-width="7" stroke-linecap="round" opacity=".6"/>
-          <text x="300" y="44" text-anchor="middle" style="font:600 11px var(--sans);fill:var(--clay);letter-spacing:.15em">30 KM</text>
-          <g id="map-towns"></g>
-          <g class="home"><circle class="pulse" cx="300" cy="260" r="7"/><circle cx="300" cy="260" r="7"/><text x="300" y="286" text-anchor="middle">Dordrecht</text></g>
-        </svg>
+      <div class="planner">
+        <form class="planner-form reveal" id="planner" novalidate>
+          <label for="due">Wanneer verwacht je je baby?
+            <input id="due" name="due" type="date" required>
+          </label>
+          <label for="town-input">Woonplaats
+            <input id="town-input" name="town" type="text" list="town-list" placeholder="Bijv. Zwijndrecht" autocomplete="address-level2" required>
+            <datalist id="town-list"></datalist>
+          </label>
+          <button class="btn btn-primary" type="submit">Bekijk reistijd</button>
+          <div class="result" id="result" aria-live="polite" hidden></div>
+        </form>
+        <div class="map-card reveal">
+          <div class="map-head">
+            <strong id="map-date">Vandaag</strong>
+            <div class="legend"><span class="l-ja">≤ 25 min</span><span class="l-krap">26–30 min</span><span class="l-nee">&gt; 30 min</span></div>
+          </div>
+          <div class="map-scroll"><svg id="map" viewBox="-25 -10 700 505" role="img" aria-label="Kaart met reistijden vanaf Dordrecht op de gekozen datum"></svg></div>
+          <label class="slider"><span>Schuif door de tijd</span>
+            <input id="map-slider" type="range" min="0" max="730" value="0" step="1" aria-describedby="map-date">
+          </label>
+          <p class="map-note">Indicatie op basis van gewone reistijden plus drukte bij omleidingen. Na de kennismaking bespreken we het definitief.</p>
+        </div>
+      </div>
+      <div class="works reveal">
+        <h3>Aangekondigde werkzaamheden aan bruggen en tunnels</h3>
+        <ul id="works"></ul>
+        <p class="map-note">Bron: Rijkswaterstaat. Data kunnen nog veranderen.</p>
       </div>
     </div>
   </section>

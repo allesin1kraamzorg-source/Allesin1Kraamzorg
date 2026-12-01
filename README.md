@@ -8,7 +8,11 @@ index.html          Home: over mij, werkwijze, werkgebied, kosten, kwaliteit
 uitzetlijst.html    Afvinkbare uitzetlijst + vluchtkoffer (vinkjes bewaard per browser)
 404.html
 assets/css/style.css
-assets/js/main.js   menu, animaties, werkgebied-check, uitzetlijst
+assets/js/main.js   menu, animaties, werkgebied-kaart, uitzetlijst
+assets/js/reistijd.js  reistijdmodel (kortste route per datum)
+assets/data/netwerk.json        plaatsen + wegen met reistijden
+assets/data/werkzaamheden.json  afsluitingen bruggen/tunnels
+tests/              unit tests (node --test)
 assets/img/         foto's (webp) + favicon
 assets/fonts/       Fraunces + DM Sans (OFL), lokaal gehost
 ```
@@ -20,9 +24,18 @@ Na ±1 minuut staat de site op `https://allesin1kraamzorg-source.github.io/Alles
 ## Tekst aanpassen
 Open `index.html` of `uitzetlijst.html` op GitHub → potloodje → wijzigen → *Commit changes*.
 
+## Werkgebied: werkzaamheden bijhouden
+Open `assets/data/werkzaamheden.json` op GitHub → potloodje. Kopieer een blok en pas aan:
+- `van` / `tot`: eerste en laatste dag (JJJJ-MM-DD). Onbekend? `null` + `periode` (tekst).
+- `dicht`: welke wegen (id's uit `netwerk.json`, bijv. `noordtunnel`, `papendrechtsebrug`).
+- `extra`: extra minuten drukte op omleidingen, bijv. `{ "brugnoord": 20 }`.
+- Grens aanpassen: `maxMinuten` (nu 30) en `krapVanaf` (nu 26).
+- Korte afsluitingen (weekend/nacht) niet invoeren: alles korter dan `minDagen` (nu 7) wordt genegeerd.
+Reistijden per weg staan in `assets/data/netwerk.json` (`min`). De tests controleren na elke wijziging of alles klopt.
+
 ## Controle
-Bij elke push draait `.github/workflows/check.yml`: kapotte links/ankers, externe bronnen en JS-syntax.
-Lokaal: `python .github/scripts/check_site.py .`
+Bij elke push draait `.github/workflows/check.yml`: kapotte links/ankers, externe bronnen, JS-syntax en unit tests.
+Lokaal: `python .github/scripts/check_site.py .` en `node --test`
 
 ## Nog te doen
 - Contactpagina / formulier

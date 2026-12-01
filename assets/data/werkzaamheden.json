@@ -1,0 +1,88 @@
+{
+  "_uitleg": "Aangekondigde werkzaamheden aan bruggen en tunnels. Nieuwe toevoegen: kopieer een blok. 'dicht' = weg-id's (uit netwerk.json) die niet te gebruiken zijn. 'extra' = extra minuten door drukte op omleidingen. Datums: JJJJ-MM-DD, 'tot' is de laatste dag. Werkzaamheden zonder datums: zet 'van'/'tot' op null; ze worden dan alleen als 'aangekondigd' getoond. Korte afsluitingen (minder dan 'minDagen' dagen, bijv. weekend- of nachtafsluitingen) worden genegeerd.",
+  "maxMinuten": 30,
+  "krapVanaf": 26,
+  "minDagen": 7,
+  "kraamperiode": {
+    "dagenVoor": 21,
+    "dagenNa": 22
+  },
+  "werkzaamheden": [
+    {
+      "id": "papendrechtsebrug-2026",
+      "naam": "Papendrechtsebrug (N3) dicht",
+      "van": "2026-07-17",
+      "tot": "2027-04-21",
+      "dicht": [
+        "papendrechtsebrug"
+      ],
+      "extra": {
+        "noordtunnel": 12,
+        "brugnoord": 12,
+        "zwijn-hia": 3
+      },
+      "omschrijving": "Renovatie van het beweegbare deel. De N3 is in beide richtingen dicht tussen Papendrecht en Dordrecht.",
+      "bron": "https://www.rijkswaterstaat.nl/wegen/projectenoverzicht/n3-renovatie-beweegbare-deel-papendrechtsebrug"
+    },
+    {
+      "id": "noordtunnel-2027-zomer",
+      "naam": "Renovatie Noordtunnel (A15)",
+      "van": "2027-05-28",
+      "tot": "2027-08-09",
+      "dicht": [
+        "noordtunnel"
+      ],
+      "extra": {
+        "brugnoord": 20,
+        "papendrechtsebrug": 5
+      },
+      "omschrijving": "Eerst 1 richting, van 7 juni t/m 22 juli beide richtingen dicht, daarna weer 1 richting. Extra reistijd via de Brug over de Noord kan oplopen tot 45 minuten.",
+      "bron": "https://www.rijkswaterstaat.nl/wegen/projectenoverzicht/a15-renovatie-noordtunnel"
+    },
+    {
+      "id": "noordtunnel-2028-zomer",
+      "naam": "Renovatie Noordtunnel (A15)",
+      "van": "2028-05-12",
+      "tot": "2028-07-17",
+      "dicht": [
+        "noordtunnel"
+      ],
+      "extra": {
+        "brugnoord": 20,
+        "papendrechtsebrug": 5
+      },
+      "omschrijving": "Beide richtingen dicht (9 weken).",
+      "bron": "https://www.rijkswaterstaat.nl/nieuws/archief/2026/10/a15-renovatie-noordtunnel-in-zomers-van-2027-en-2028"
+    },
+    {
+      "id": "drechttunnel-2029",
+      "naam": "Renovatie Drechttunnel (A16)",
+      "van": null,
+      "tot": null,
+      "periode": "Zomers van 2029 en 2030",
+      "dicht": [
+        "drechttunnel"
+      ],
+      "extra": {
+        "verkeersbrug": 10
+      },
+      "omschrijving": "Exacte data nog niet bekend.",
+      "bron": "https://www.rijkswaterstaat.nl/wegen/projectenoverzicht/renovatie-bruggen-en-tunnels-drechtsteden/planning"
+    },
+    {
+      "id": "verkeersbrug-2030",
+      "naam": "Renovatie Verkeersbrug Dordrecht (N3)",
+      "van": null,
+      "tot": null,
+      "periode": "2030 – 2032",
+      "dicht": [
+        "verkeersbrug"
+      ],
+      "extra": {
+        "drechttunnel": 10
+      },
+      "omschrijving": "In voorbereiding, exacte afsluitingen nog niet bekend.",
+      "bron": "https://www.rijkswaterstaat.nl/wegen/projectenoverzicht/renovatie-bruggen-en-tunnels-drechtsteden/planning"
+    }
+  ]
+}
