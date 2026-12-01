@@ -1,21 +1,31 @@
-# Alles in 1 Kraamzorg – website
+# Alles in 1 Kraamzorg
 
-Statische versie van www.allesin1kraamzorg.nl (voorheen WordPress), gehost op GitHub Pages.
+Website van Sabrina Kleijnendorst, zelfstandig kraamverzorgende in Dordrecht. Volledig statisch (HTML/CSS/JS), zonder externe afhankelijkheden, gehost op GitHub Pages.
 
-## Pagina aanpassen
-Open `<pagina>/index.html` (bijv. `diensten/index.html`) op GitHub → potloodje → tekst wijzigen → *Commit changes*. Binnen ~1 minuut live.
+## Structuur
+```
+index.html          Home: over mij, werkwijze, werkgebied, kosten, kwaliteit
+uitzetlijst.html    Afvinkbare uitzetlijst + vluchtkoffer (vinkjes bewaard per browser)
+404.html
+assets/css/style.css
+assets/js/main.js   menu, animaties, werkgebied-check, uitzetlijst
+assets/img/         foto's (webp) + favicon
+assets/fonts/       Fraunces + DM Sans (OFL), lokaal gehost
+```
 
-## Formulieren
-Contact en gastenboek versturen via [FormSubmit](https://formsubmit.co) naar allesin1.kraamzorg@gmail.com.
-Eerste inzending: bevestigingsmail van FormSubmit éénmalig activeren.
-Gastenboekberichten komen per mail binnen; plaats ze handmatig in `nieuw-gastenboek/index.html`.
+## Online zetten (GitHub Pages)
+Settings → Pages → Source: *Deploy from a branch* → `main` / `(root)` → Save.
+Na ±1 minuut staat de site op `https://allesin1kraamzorg-source.github.io/Allesin1Kraamzorg/`.
 
-## Hosting instellen (eenmalig)
-1. Repo → Settings → Pages → Source: *Deploy from a branch* → `main` / `(root)`.
-2. Custom domain: `www.allesin1kraamzorg.nl` (staat al in `CNAME`) → *Enforce HTTPS* aanzetten.
-3. DNS bij de domeinprovider:
-   - `www` CNAME → `allesin1kraamzorg-source.github.io`
-   - `@` A → `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
-4. Pas daarna het WordPress-hostingpakket opzeggen (domein zelf aanhouden!).
+## Tekst aanpassen
+Open `index.html` of `uitzetlijst.html` op GitHub → potloodje → wijzigen → *Commit changes*.
 
-`check.yml` controleert bij elke push dat er geen kapotte interne links zijn.
+## Controle
+Bij elke push draait `.github/workflows/check.yml`: kapotte links/ankers, externe bronnen en JS-syntax.
+Lokaal: `python .github/scripts/check_site.py .`
+
+## Nog te doen
+- Contactpagina / formulier
+- Gastenboek
+- Links naar Facebook e.d.
+- Eigen domein (allesin1kraamzorg.nl)
