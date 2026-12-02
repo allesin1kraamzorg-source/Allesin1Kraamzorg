@@ -4,12 +4,14 @@ Website van Sabrina Kleijnendorst, zelfstandig kraamverzorgende in Dordrecht. Vo
 
 ## Structuur
 ```
-index.html          Home: over mij, werkwijze, werkgebied, kosten, kwaliteit
+index.html          Home: over mij, werkwijze, werkgebied, kosten, kwaliteit, vragen, aanmelden/contact
 uitzetlijst.html    Afvinkbare uitzetlijst + vluchtkoffer (vinkjes bewaard per browser)
 404.html
 assets/css/style.css
 assets/js/main.js   menu, animaties, werkgebied-kaart, uitzetlijst
 assets/js/reistijd.js  reistijdmodel (kortste route per datum)
+assets/js/contact.js   aanmeldformulier → opent WhatsApp/mail met ingevuld bericht (niets opgeslagen)
+assets/js/gastenboek.js  toont gastenboek.json
 assets/data/netwerk.json        plaatsen + wegen met reistijden
 assets/data/werkzaamheden.json  afsluitingen bruggen/tunnels
 tests/              unit tests (node --test)
@@ -38,7 +40,7 @@ Bij elke push draait `.github/workflows/check.yml`: kapotte links/ankers, extern
 Lokaal: `python .github/scripts/check_site.py .` en `node --test`
 
 ## Nog te doen
-- Contactpagina / formulier
 - Gastenboek
-- Links naar Facebook e.d.
+- Eigen bijdrage kraamzorg elk jaar bijwerken in index.html (#kosten)
+- og:image + canonical toevoegen zodra het eigen domein actief is
 - Eigen domein (allesin1kraamzorg.nl)
