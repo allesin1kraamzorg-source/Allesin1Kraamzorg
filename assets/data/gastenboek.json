@@ -1,0 +1,64 @@
+{
+  "_uitleg": "Gastenboek. Nieuwe ervaring toevoegen: kopieer een blok uit _voorbeeld naar 'ervaringen' (let op de komma's tussen blokken). Verplicht: naam, datum, tekst. datum = maand van de kraamweek: JJJJ-MM (of JJJJ / JJJJ-MM-DD). Optioneel: plaats, baby, sterren (1-5), uitgelicht (true = groot bovenaan; alleen de nieuwste uitgelichte wordt getoond). Witregel in de tekst = nieuwe alinea: schrijf \\n\\n. Volgorde maakt niet uit, de site sorteert op datum (nieuwste eerst). Vraag altijd toestemming voor naam en tekst. \"voorbeeld\": true = tijdelijk nepbericht; zolang er één in staat toont de pagina een melding. Verwijder ze als de echte berichten erin staan.",
+  "_voorbeeld": [
+    {
+      "naam": "Voornaam & Voornaam",
+      "plaats": "Dordrecht",
+      "baby": "Naam baby",
+      "datum": "2026-05",
+      "sterren": 5,
+      "uitgelicht": false,
+      "tekst": "Eerste alinea.\n\nTweede alinea."
+    }
+  ],
+  "ervaringen": [
+    {
+      "naam": "Voorbeeld gezin",
+      "plaats": "Dordrecht",
+      "baby": "Baby",
+      "datum": "2026-09",
+      "sterren": 5,
+      "uitgelicht": true,
+      "voorbeeld": true,
+      "tekst": "Dit is een tijdelijk uitgelicht voorbeeldbericht. Hier komt later een mooie, korte quote van een gezin."
+    },
+    {
+      "naam": "Voorbeeld A",
+      "plaats": "Zwijndrecht",
+      "datum": "2026-05",
+      "sterren": 5,
+      "voorbeeld": true,
+      "tekst": "Dit is een tijdelijk voorbeeldbericht. Hier komt later een echte ervaring van een gezin te staan."
+    },
+    {
+      "naam": "Voorbeeld B & C",
+      "datum": "2025-12",
+      "sterren": 5,
+      "voorbeeld": true,
+      "tekst": "Dit is een tijdelijk voorbeeldbericht. Hier komt later een echte ervaring van een gezin te staan.\n\nEen tweede alinea laat zien hoe langere berichten eruitzien."
+    },
+    {
+      "naam": "Voorbeeld D",
+      "plaats": "Hendrik-Ido-Ambacht",
+      "baby": "Baby",
+      "datum": "2025-11",
+      "voorbeeld": true,
+      "tekst": "Dit is een tijdelijk voorbeeldbericht. Hier komt later een echte ervaring van een gezin te staan."
+    },
+    {
+      "naam": "Voorbeeld E",
+      "datum": "2025-06",
+      "sterren": 4,
+      "voorbeeld": true,
+      "tekst": "Dit is een tijdelijk voorbeeldbericht. Hier komt later een echte ervaring van een gezin te staan. Dit is een tijdelijk voorbeeldbericht. Hier komt later een echte ervaring van een gezin te staan. Dit is een tijdelijk voorbeeldbericht. Hier komt later een echte ervaring van een gezin te staan. Dit is een tijdelijk voorbeeldbericht. Hier komt later een echte ervaring van een gezin te staan. Dit is een tijdelijk voorbeeldbericht. Hier komt later een echte ervaring van een gezin te staan. Dit is een tijdelijk voorbeeldbericht. Hier komt later een echte ervaring van een gezin te staan. "
+    },
+    {
+      "naam": "Voorbeeld F",
+      "plaats": "Papendrecht",
+      "datum": "2025-02",
+      "sterren": 5,
+      "voorbeeld": true,
+      "tekst": "Dit is een tijdelijk voorbeeldbericht. Hier komt later een echte ervaring van een gezin te staan."
+    }
+  ]
+}
