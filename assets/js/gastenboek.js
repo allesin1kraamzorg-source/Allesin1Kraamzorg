@@ -30,7 +30,7 @@
   }
   function initialen(naam) {
     var w = String(naam || '').split(/\s*(?:&|\ben\b|,)\s*|\s+/).filter(function (x) { return /^\p{L}/u.test(x); });
-    if (!w.length) return '♡';
+    if (!w.length || /^anoniem$/i.test(String(naam).trim())) return '♡';
     var a = w[0][0], b = w.length > 1 ? w[w.length - 1][0] : '';
     // "Lisa & Mark" → L&M, "Lisa de Vries" → LV
     return (/&|\ben\b/.test(naam) && b ? a + '&' + b : a + b).toUpperCase();

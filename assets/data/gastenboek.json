@@ -1,5 +1,5 @@
 {
-  "_uitleg": "Gastenboek. Nieuwe ervaring toevoegen: kopieer een blok uit _voorbeeld naar 'ervaringen' (let op de komma's tussen blokken). Verplicht: naam, datum, tekst. datum = maand van de kraamweek: JJJJ-MM (of JJJJ / JJJJ-MM-DD). Optioneel: plaats, baby, sterren (1-5), uitgelicht (true = groot bovenaan; alleen de nieuwste uitgelichte wordt getoond). Witregel in de tekst = nieuwe alinea: schrijf \\n\\n. Volgorde maakt niet uit, de site sorteert op datum (nieuwste eerst). Vraag altijd toestemming voor naam en tekst. \"voorbeeld\": true = tijdelijk nepbericht; zolang er één in staat toont de pagina een melding. Verwijder ze als de echte berichten erin staan.",
+  "_uitleg": "Gastenboek. Nieuwe ervaring toevoegen: kopieer een blok uit _voorbeeld naar 'ervaringen' (let op de komma's tussen blokken). Verplicht: naam, datum, tekst. datum = maand van de kraamweek: JJJJ-MM (of JJJJ / JJJJ-MM-DD). Optioneel: plaats, baby, sterren (1-5), uitgelicht (true = groot bovenaan; alleen de nieuwste uitgelichte wordt getoond). Witregel in de tekst = nieuwe alinea: schrijf \\n\\n. Volgorde maakt niet uit, de site sorteert op datum (nieuwste eerst). Vraag altijd toestemming voor naam en tekst.",
   "_voorbeeld": [
     {
       "naam": "Voornaam & Voornaam",
@@ -13,52 +13,182 @@
   ],
   "ervaringen": [
     {
-      "naam": "Voorbeeld gezin",
-      "plaats": "Dordrecht",
-      "baby": "Baby",
+      "naam": "Anèl",
       "datum": "2026-09",
-      "sterren": 5,
-      "uitgelicht": true,
-      "voorbeeld": true,
-      "tekst": "Dit is een tijdelijk uitgelicht voorbeeldbericht. Hier komt later een mooie, korte quote van een gezin."
+      "tekst": "Wij zijn ontzettend blij met onze Sabrina! Ze was heel lief, warm en betrokken en zorgde ervoor dat we ons meteen op ons gemak voelden. We hebben ontzettend veel handige tips en uitleg gekregen over de verzorging van onze baby. Ze nam echt de tijd voor ons en stond altijd klaar om te helpen of vragen te beantwoorden. We kijken met een heel fijn gevoel terug op de kraamweek en zouden haar zeker aanbevelen aan andere ouders! ❤️"
     },
     {
-      "naam": "Voorbeeld A",
-      "plaats": "Zwijndrecht",
+      "naam": "Kim, Alex & Jaydi",
       "datum": "2026-05",
-      "sterren": 5,
-      "voorbeeld": true,
-      "tekst": "Dit is een tijdelijk voorbeeldbericht. Hier komt later een echte ervaring van een gezin te staan."
+      "tekst": "Wij hebben de kraamzorg van Sabrina als zeer prettig ervaren. Ze maakte meteen een warme indruk: lief, vriendelijk en zorgzaam. Bij haar kon je helemaal jezelf zijn. Ze was aanwezig waar nodig, maar gaf ons als gezin ook de ruimte om in onze eigen bubbel te blijven. Daarnaast gaf ze waardevolle tips voor onze dochter, zoals een goede til- en drinkhouding. Ook de babymassages waren erg leuk om te doen en leerzaam. Al met al een echte aanrader!"
     },
     {
-      "naam": "Voorbeeld B & C",
+      "naam": "Michael en Roos",
       "datum": "2025-12",
-      "sterren": 5,
-      "voorbeeld": true,
-      "tekst": "Dit is een tijdelijk voorbeeldbericht. Hier komt later een echte ervaring van een gezin te staan.\n\nEen tweede alinea laat zien hoe langere berichten eruitzien."
+      "tekst": "Lieve toekomstige ouders,\n\nWij hebben een geweldige kraamweek gehad dankzij Sabrina. Ze bracht zoveel rust in huis en voelde precies aan wat we nodig hadden. Ze was er voor mij met haar zorg en kennis, hielp mijn partner zichtbaar groeien in zijn rol als papa en dacht actief mee bij het op gang brengen van mijn borstvoeding. Kortom: Sabrina is een warme, deskundige en oprechte kraamverzorgster die je je kindje zó zou toevertrouwen. Wij gunnen iedere ouder zo’n fijne start.",
+      "uitgelicht": true
     },
     {
-      "naam": "Voorbeeld D",
-      "plaats": "Hendrik-Ido-Ambacht",
-      "baby": "Baby",
+      "naam": "Melissa en Joshua",
       "datum": "2025-11",
-      "voorbeeld": true,
-      "tekst": "Dit is een tijdelijk voorbeeldbericht. Hier komt later een echte ervaring van een gezin te staan."
+      "tekst": "Wij hebben onze kraamweek heel fijn ervaren dankzij Sabrina. Ze deed precies wat wij van een kraamhulp hadden verwacht. Wij vonden het fijn dat ze wat meer op de achtergrond was, maar zodra wij wel haar hulp bij iets nodig hadden was ze er meteen. Ze heeft het hele huishouden gerund de afgelopen dagen, wat heel fijn was zodat wij alle aandacht aan onze pasgeboren zoon konden schenken. Zeker een aanrader!"
     },
     {
-      "naam": "Voorbeeld E",
+      "naam": "Djelisa",
+      "datum": "2025-11",
+      "tekst": "Wij hebben een fantastische kraamweek gehad dankzij Sabrina. Negen dagen lang heeft zij met veel zorg, kennis en toewijding voor ons gezin gezorgd. Ze gaf ons niet alleen alle praktische tips en waardevolle kennis mee, maar deed dit op een kundige en rustige manier, zonder er te veel bovenop te zitten. Sabrina voelde precies aan wat we nodig hadden, werkte hard en zorgde ervoor dat wij met vertrouwen de kraamtijd konden afsluiten. Dankzij haar kijken we met een heel goed gevoel terug op deze bijzondere periode. We zijn Sabrina onwijs dankbaar voor alles wat ze voor ons heeft gedaan — ze is echt een hele fijne kraamverzorgende!"
+    },
+    {
+      "naam": "Doenja",
       "datum": "2025-06",
-      "sterren": 4,
-      "voorbeeld": true,
-      "tekst": "Dit is een tijdelijk voorbeeldbericht. Hier komt later een echte ervaring van een gezin te staan. Dit is een tijdelijk voorbeeldbericht. Hier komt later een echte ervaring van een gezin te staan. Dit is een tijdelijk voorbeeldbericht. Hier komt later een echte ervaring van een gezin te staan. Dit is een tijdelijk voorbeeldbericht. Hier komt later een echte ervaring van een gezin te staan. Dit is een tijdelijk voorbeeldbericht. Hier komt later een echte ervaring van een gezin te staan. Dit is een tijdelijk voorbeeldbericht. Hier komt later een echte ervaring van een gezin te staan. "
+      "baby": "Niene",
+      "tekst": "Sabrina, wat een fijne vrouw, heel lief en zorgzaam. Het is zo fijn dat ze een volle week bij ons is, dat geeft ons veel rust en vertrouwen. Ze gaat leuk om met onze kindjes en ze is rustig en zacht van aard waardoor dat makkelijk blend in onze gezinsdynamiek. Ze neemt graag de tijd om iets uit te leggen of je verhaal aan te horen en vind geen enkele vraag te gek. Wat we leuk vinden aan haar is dat ze persoonlijk is en ook gewoon lekker verteld over hoe zij zelf iets heeft ervaren met haar kinderen, situatie of in haar werkgebied.\n\nDankjewel dat je ons een fijne kraamweek hebt bezorgd. Liefs, Frank, Doenja, Jelte en baby Niene"
     },
     {
-      "naam": "Voorbeeld F",
-      "plaats": "Papendrecht",
+      "naam": "Jesika",
+      "datum": "2025-06",
+      "tekst": "Een hele goede kraamzorg. Als je opzoek bent naar een rustige kraamzorg die doet waarvoor ze komt, dan is Sabrina zeker geschikt. Ze heeft ons goed geholpen met de komst van de tweede. Ook werd onze dochter van bijna 2 door haar vermaakt. Ondertussen wordt het huishouden gedaan en zelfs ons avondeten werd klaargemaakt. Ik had haar graag bij mijn 1e ook gehad, en raad haar bij toekomstige moeders zeker aan!"
+    },
+    {
+      "naam": "Arja",
       "datum": "2025-02",
-      "sterren": 5,
-      "voorbeeld": true,
-      "tekst": "Dit is een tijdelijk voorbeeldbericht. Hier komt later een echte ervaring van een gezin te staan."
+      "tekst": "Wat een verademing toen Sabrina binnenkwam. Een rustige, liefdevolle kraamverzorgster die precies aanvoelde wat we nodig hadden. Ook ons oudste zoontje was erg op je gesteld, je hoorde die week gewoon bij ons gezin! Bedankt voor alle fijne adviezen en hulp!\n\nGroetjes, Maarten, Arja, Sam en Max"
+    },
+    {
+      "naam": "Jelmer en Fleur",
+      "datum": "2024-09",
+      "tekst": "Sabrina heeft ons super bijgestaan en is een ster in onopvallend aanwezig zijn. Aan het eind van iedere dag waren wij verbaasd over alle werkzaamheden die zij in het huis had verricht. Dit ging niet ten koste van de zorg voor de kraamvrouw of de baby."
+    },
+    {
+      "naam": "Remco en Zsa Zsa",
+      "datum": "2024-04",
+      "tekst": "We hebben een hele fijne week met Sabrina gehad. Sabrina heeft ons geholpen en vol vertrouwen gaan we nu de komende tijd tegemoet. Sabrina zelf is heel rustig, flexibel en denkt mee. Ze helpt waar kan, heel fijn!"
+    },
+    {
+      "naam": "Charlotte",
+      "datum": "2024-01",
+      "tekst": "Wij zijn ontzettend tevreden over de hulp van Sabrina in onze kraamperiode. Uiterst vakkundig, rustig en ondersteunend. Tast goed af hoeveel hulp je van haar verwacht. Ze neemt je heel relaxed aan de hand mee wat je moet weten, je vertrouwen in moet krijgen, de verschillende manieren. Wij raden haar absoluut aan!! Zijn er nog niet over uit of we nog een 3de kindje wensen maar dan zeker willen we dat Sabrina ons weer helpt in de eerste week. Super bedankt!"
+    },
+    {
+      "naam": "Martijn & Erika",
+      "datum": "2023-11",
+      "baby": "Arthur",
+      "tekst": "Bedankt voor alles Sabrina! Voor het eerst ouders worden is niet niks, jij hebt ons het vertrouwen gegeven dat we dit samen kunnen. De rust die jij bracht tijdens onze kraamweek was echt goud waard! Met alle vertrouwen konden we onze zoon Arthur bij jou laten, terwijl wij een extra uurtje slaap konden pakken. Je bent een heel fijn mens om erbij te hebben in deze bijzondere periode! Met al onze vragen konden we bij jou terecht. We zullen je dan ook zeker aanraden aan iedereen die op zoek is naar een betrouwbare, goede kraamzorg."
+    },
+    {
+      "naam": "Julienne",
+      "datum": "2023-04",
+      "tekst": "Lieve Sabrina, je hebt ons letterlijk en figuurlijk doen landen als kersvers gezin van 5. Onze kraamweek startte rommelig en is last minute door jou overgenomen, waarvoor we je niet genoeg kunnen bedanken. Je kwam binnen en hebt precies in de gaten wat waar en wanneer nodig is. Zonder op de voorgrond te treden ondersteun, ontzorg en voorzie je ons van de nodige informatie en adviezen. Je bent zeer toegankelijk, professioneel en hebt ontzettend veel ervaring. Precies wat we fijn vonden bij ons eerste kind, mistte bij de tweede en gelukkig weer mochten ervaren bij de derde! Bij een vierde weet ik in ieder geval wie we nodig hebben ☺️"
+    },
+    {
+      "naam": "Max, Floor en Boris",
+      "datum": "2023-03",
+      "tekst": "Wij kijken terug op een heel fijne kraamweek. Sabrina brengt veel rust met zich mee in een spannende tijd (eerste kindje voor ons), ze laat je snel op je gemak voelen, is behulpzaam en gezellig. We hadden ons geen betere hulp kunnen wensen! Sabrina, nogmaals bedankt!"
+    },
+    {
+      "naam": "Nydia",
+      "datum": "2022-12",
+      "tekst": "Op 22 nov beviel ik als alleenstaande mama van een tweeling. Ik vond het best spannend om naar huis te gaan met 2 kleintjes maar Sabrina heeft ons fantastisch opgevangen! Ik ben ontzettend blij met mijn keuze voor Sabrina! Ze heeft een heel warme en rustige persoonlijkheid, is heel behulpzaam, denkt mee en is heel flexibel. Ze heeft mij veel zelfvertrouwen gegeven. Ik had geen fijnere kraamverzorgster kunnen wensen en kan haar aan iedereen aanraden! Bedankt Sabrina voor de fijne kraamtijd! ❤️"
+    },
+    {
+      "naam": "Roxanne",
+      "datum": "2022-11",
+      "tekst": "Bij onze 2e hebben we kraamzorg ontvangen van Sabrina. Het was een hele fijne kraamweek. Sabrina is rustig en vriendelijk en heeft oog voor het hele gezin. Ze heeft mij ook heel fijn ondersteund toen mijn borstvoeding moeizaam op gang kwam. Ondanks dat het ons 2e kindje was heb ik veel van Sabrina mogen leren zoals babymassage en ‘verhuilen’. Ik zou Sabrina aan iedereen aanraden! Dank voor de fijne kraamweek."
+    },
+    {
+      "naam": "Lianne",
+      "datum": "2022-09",
+      "tekst": "Sabrina is een hele rustige lieve op de achtergrond vakkundige kraamverzorgster. Wij hebben daardoor een hele fijne week met haar gehad."
+    },
+    {
+      "naam": "Lisanne",
+      "datum": "2022-05",
+      "tekst": "We hebben de samenwerking als ontzettend prettig ervaren. Sabrina is een warme, rustige persoonlijkheid die echt de tijd neemt voor het gezin. Ze kijkt goed naar waar de behoefte ligt en past haar dienst hier feilloos op aan. We kijken terug op een hele fijne kraamweek! Bedankt voor alles!!"
+    },
+    {
+      "naam": "Madlen",
+      "datum": "2022-05",
+      "tekst": "Sabrina was bij ons voor ons eerste kindje. Ze was erg behulpzaam, hoefde geen aansturing en heeft veel kennis in huis. We hebben dankzij haar erg genoten van onze kraamtijd."
+    },
+    {
+      "naam": "Astrid & Yorick",
+      "datum": "2022-03",
+      "tekst": "Sabrina was de kraamzorg bij ons kindje. Zij leerde ons alle kneepjes van het ouderschap om vol vertrouwen dit zelf te kunnen uitvoeren. Ze sprong goed bij waar nodig en zorgde voor rust en regelmaat in het huis. Wij zijn erg tevreden over hoe je ons en de kleine geholpen hebt."
+    },
+    {
+      "naam": "Nicky",
+      "datum": "2022-03",
+      "tekst": "Sabrina was de vervangende kraamzorg bij onze eerste. Toen we zwanger waren van onze tweede, hebben gelijk contact opgenomen met haar. Ze is rustig in de omgang, doet haar ding en springt bij met raad en daad waar dit nodig is. Aanrader!"
+    },
+    {
+      "naam": "Noëlle",
+      "datum": "2021-11",
+      "tekst": "Heerlijke kraamweek gehad! Wat meteen opvalt is de rust die Sabrina meebrengt. Iets dat zeker naar onze kleine man uitstraalde, die ontspande meteen bij Sabrina. Verder heeft ze mij goed geholpen bij de borstvoeding. Zolang ik niet wilde opgeven, deed zij dat ook niet. Dankzij haar vele tips is het uiteindelijk ook gelukt. Uiteindelijk heeft ze ons in die ruime week zoveel geleerd en zoveel zelfvertrouwen gegeven, dat wij er helemaal klaar voor waren de dag dat ze weg ging."
+    },
+    {
+      "naam": "Charlotte",
+      "datum": "2021-08",
+      "tekst": "Wij zijn erg tevreden met Sabrina. Wij zijn goed geholpen met vragen die we hadden. Ze heeft overigens een netwerk waarop ze kan terugvallen als er gespecialiseerde vragen rond bijvoorbeeld borstvoeding zijn. Door het snelle handelen van Sabrina, konden wij al extra inzetten op borstvoeding voor onze afspraak met de lactatiekundige. Verder is zij rustig en gestructureerd wat ideaal is in een week waarin alles nieuw is. Bij een volgend kindje zouden we haar zeker weer vragen."
+    },
+    {
+      "naam": "Gitte",
+      "datum": "2021-08",
+      "tekst": "Super fijne kraamhulp voor het hele gezin! Sabrina was er al bij onze eerste en nu bij de tweede maakte ze ook weer deel uit van het gezin. Wanneer de oudste (23 maanden) thuiskomt van het kinderdagverblijf en vraagt waar Sabrina is dan doe je iets goed volgens mij! Fijne kraamweek gehad met Sabrina!"
+    },
+    {
+      "naam": "Nicky",
+      "datum": "2021-02",
+      "tekst": "Een jaar geleden kregen we kraamzorg van Sabrina. Het was een fijne kraamweek met haar. Super lief, werkt netjes en stond ons bij met raad en daad. Konden alles aan haar vragen, niets was haar te veel. Ze is een rustig iemand die op de achtergrond haar ding doet, maar wel altijd paraat stond voor ons. Als we voor een tweede kindje gaan, dan is zij de eerste die wij contacteren voor de kraamzorg!"
+    },
+    {
+      "naam": "Anoniem",
+      "datum": "2020-10",
+      "tekst": "Een heerlijke kraamweek gehad, dankzij de goede zorgen van Sabrina! Sabrina was hier voor de tweede keer en we zouden haar graag aanraden bij vrienden en familie! Ze is deskundig, rustig, heeft oog voor detail en denkt graag mee. Ook onze oudste zoon werd niet vergeten en kreeg de nodige aandacht. Sabrina, bedankt!"
+    },
+    {
+      "naam": "Nini",
+      "datum": "2020-08",
+      "tekst": "Sabrina is een rustige maar alerte kraamhulp. Ze integreert goed in het gezin, maar is niet TE aanwezig. De kinderen waren gek op haar, en zo zullen ook wij haar hulp missen. Het is dat dit ons laatste kindje is, anders hadden we haar zeker een volgende keer weer gevraagd. Het was een TOPweek met Sabrina."
+    },
+    {
+      "naam": "Lara",
+      "datum": "2020-07",
+      "tekst": "Wij hebben enorm genoten van onze kraamweek, mede door de geweldige inzet van Sabrina. Ze is heel kundig & ervaren, waardoor ze ons goed op weg heeft kunnen helpen. Dit doet ze in alle rust & met goede zorg waarbij ze geduldig te werk gaat. ’s Morgens beginnen met een ontbijtje op bed was al heel fijn... Maar daarnaast heeft ze ons ook goed geholpen met het op gang krijgen van de borstvoeding, hiervoor had ze elke dag goede tips. Ze heeft ons in een week tijd het nodige vertrouwen gegeven om het groot brengen van onze kleine meid samen verder op te pakken. Jammer dat de week zo snel voorbij is gevlogen. Maar bij de komst van een broertje of zusje zullen we Sabrina zeker opnieuw benaderen."
+    },
+    {
+      "naam": "Chantal",
+      "datum": "2020-05",
+      "tekst": "Heerlijke kraamweek gehad! Sabrina doet er alles aan om je een fijne kraamweek te geven. Zorgt op de achtergrond dat alles schoon is. Ze geeft veel tips en adviezen en helpt erg fijn bij de borstvoeding. Ze is erg rustig waardoor je een heerlijk ontspannen kraamweek hebt. Denkt goed mee in alles, was ook erg fijn in deze coronatijd."
+    },
+    {
+      "naam": "Samantha",
+      "datum": "2020-02",
+      "tekst": "Dankzij de goede zorgen van Sabrina een heerlijke kraamweek gehad!! Na de geboorte van ons eerste kindje is alles toch nog heel nieuw en spannend. Sabrina heeft ons hier zo goed bij geholpen. Door de rust en kalmte die zij uitstraalt, was het voor ons ook een ontspannen week. Heel veel bruikbare tips en adviezen gehad. En niet te vergeten een ‘lesje’ babymassage, hier gaan we nog veel gebruik van maken! Nogmaals bedankt Sabrina voor alle goede zorgen en een hele gezellige week!! Wij hadden ons geen betere kraamweek kunnen voorstellen en ik zou je ook zeker aanraden bij iedereen!"
+    },
+    {
+      "naam": "Anoniem",
+      "datum": "2019-11-18",
+      "tekst": "Sabrina heeft zeer goed werk geleverd! Ze is altijd op tijd en kijkt en luistert heel goed naar wat nodig is in het gezin! Ik zou haar zeker aanraden bij vriendinnen."
+    },
+    {
+      "naam": "Anoniem",
+      "datum": "2019-09-12",
+      "tekst": "Super fijne kraamtijd gehad! Gaan Sabrina ook zeker aanraden bij vrienden/kennissen!"
+    },
+    {
+      "naam": "Anoniem",
+      "datum": "2019-09-12",
+      "tekst": "Sabrina was een superfijne ondersteuning in de kraamweek na de geboorte van ons eerste kindje! Sabrina is een deskundige, rustige, geduldige, zorgzame, gezellige en meedenkende kraamhulp. We konden alle vragen bij haar kwijt. Echt een aanrader!"
+    },
+    {
+      "naam": "Anoniem",
+      "datum": "2019-07-20",
+      "tekst": "Een ontspannen kraamweek dankzij de goede zorgen van Sabrina. Behulpzaam en prettig aanwezig op de achtergrond, alles zodat wij een ontspannen week konden ervaren. Met daarbij haar hulp en kennis. Succesvolle borstvoedingsbegeleiding. Geeft haar goed bruikbare tips en adviezen. Maar laat alles totaal in keuze aan hoe wij het graag wilden deze week. Wij zullen hier mooie en fijne herinneringen aan overhouden!"
+    },
+    {
+      "naam": "Anoniem",
+      "datum": "2019-05-24",
+      "tekst": "Super kraamhulp! Heel erg genoten van de rust en hoe ze omging met onze 2 andere kinderen. Het was (en is nog steeds) een feestje bij ons thuis."
     }
   ]
 }

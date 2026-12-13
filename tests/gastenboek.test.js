@@ -23,6 +23,7 @@ test('initialen', () => {
   assert.equal(G.initialen('Lisa de Vries'), 'LV');
   assert.equal(G.initialen('Özlem'), 'Ö');
   assert.equal(G.initialen(''), '♡');
+  assert.equal(G.initialen('Anoniem'), '♡');
 });
 test('controleer: verplichte velden, sterren en uitgelicht', () => {
   assert.equal(G.controleer({ naam: 'A', datum: '2024-01', tekst: 't' }, 0).length, 0);

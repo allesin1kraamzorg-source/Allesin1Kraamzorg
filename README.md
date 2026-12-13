@@ -42,5 +42,6 @@ Lokaal: `python .github/scripts/check_site.py .` en `node --test`
 ## Nog te doen
 - Gastenboek
 - Eigen bijdrage kraamzorg elk jaar bijwerken in index.html (#kosten)
+- Reistijdplanner staat verborgen in index.html (section id="reistijd" hidden); kaart werkgebied: tools/werkgebied_kaart.py
 - og:image + canonical toevoegen zodra het eigen domein actief is
 - Eigen domein (allesin1kraamzorg.nl)
